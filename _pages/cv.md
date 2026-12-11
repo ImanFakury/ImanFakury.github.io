@@ -37,7 +37,7 @@ Research Experience
 
 Publications
 ======
-* **Iman Alizadeh Fakouri**, Rojin Salmani, Amitis Mirabedini, Sina Jorjani, Ozgur Gurbuz, Caglar Tunc, and Mikail Erdem, *"Machine-Learning-Based Broadband Path Loss Modeling for THz Aerial Networks,"* submitted to *IEEE Transactions on Vehicular Technology*, 2026. ([Paper PDF](/files/THz_Path_Loss_TVT2026.pdf))
+* **Iman Alizadeh Fakouri**, Rojin Salmani, Amitis Mirabedini, Sina Jorjani, Mikail Erdem, Caglar Tunc, and Ozgur Gurbuz, *"Machine Learning Based Broadband Path Loss Modeling for Terahertz Band Aerial Networks,"* submitted to *IEEE Transactions on Vehicular Technology*, 2026. ([Paper PDF](/files/2612.16434v1.pdf))
 
 Teaching Experience
 ======
