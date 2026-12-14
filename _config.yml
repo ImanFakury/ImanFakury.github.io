@@ -4,7 +4,7 @@ site_theme               : "air" # Minimal light theme; options: "default", "air
 title                    : "Iman Alizadeh Fakouri"
 title_separator          : "-"
 name                     : &name "Iman Alizadeh Fakouri"
-description              : &description "B.S. in Electrical Engineering, Sharif University of Technology | Wireless Communications, THz Networks & Machine Learning"
+description              : &description "Iman Alizadeh Fakouri (Iman Fakury) — Electrical Engineering, Sharif University of Technology. Research in THz aerial networks, 5G, and machine learning."
 url                      : https://imanfakury.github.io
 baseurl                  : ""
 repository               : "ImanFakury/ImanFakury.github.io"
@@ -54,7 +54,7 @@ author:
   keybase          :
   instagram        :
   lastfm           :
-  linkedin         : "YOUR_LINKEDIN_USERNAME" # Username only (e.g., iman-alizadeh-fakouri)
+  linkedin         : "iman-alizadeh-fakouri"
   mastodon         :
   medium           :
   pinterest        :
@@ -124,11 +124,13 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 : profile.jpg
-og_description           : "Academic website of Iman Alizadeh Fakouri"
+og_description           : "Iman Alizadeh Fakouri (Iman Fakury) — Academic website"
 social:
   type                   : Person
   name                   : "Iman Alizadeh Fakouri"
   links:
+    - "https://github.com/ImanFakury"
+    - "https://www.linkedin.com/in/iman-alizadeh-fakouri/"
 
 # Analytics
 analytics:
