@@ -5,32 +5,10 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<p>
+  <strong><a href="/files/2612.16434v1.pdf">Machine Learning Based Broadband Path Loss Modeling for Terahertz Band Aerial Networks</a></strong><br>
+  Iman Alizadeh Fakouri, Rojin Salmani, Amitis Mirabedini, Sina Jorjani, Mikail Erdem, Caglar Tunc, and Ozgur Gurbuz<br>
+  <em>Submitted to IEEE Transactions on Vehicular Technology</em>, 2026 · <a href="/files/2612.16434v1.pdf">PDF</a>
+</p>
