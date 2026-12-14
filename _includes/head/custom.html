@@ -23,10 +23,10 @@
 <meta name="theme-color" content="var(--global-bg-color)"/>
 
 <style>
-  /* Hide calendar icon and "Published: Date" on Portfolio/Projects archive */
-  .archive__item .page__date {
-    display: none !important;
-  }
+  /* Hide calendar icon and "Published: Date" on Projects list and individual project pages */
+ .page__date {
+   display: none !important;
+}
 
   /* Collapse empty excerpts (e.g., Publications page) */
   .archive__item-excerpt:empty {
@@ -76,6 +76,14 @@
     }
   }
 </style>
+{% if page.collection == 'portfolio' %}
+<style>
+  .page__content strong,
+  .page__content b {
+    font-weight: normal;
+  }
+</style>
+{% endif %}
 <script>
   if (!localStorage.getItem("theme")) {
     localStorage.setItem("theme", "light");
